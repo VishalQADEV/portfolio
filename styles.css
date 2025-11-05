@@ -1,0 +1,11 @@
+:root {
+  --bg: #f7f7f7;
+  --text: #111;
+}
+body { font-family: Arial, sans-serif; margin: 2rem; background: var(--bg); color: var(--text); }
+header { text-align: center; }
+#projects { margin-top: 1.5rem; }
+button { margin-top: 10px; padding: 6px 10px; cursor: pointer; }
+
+/* dark mode */
+body.dark { --bg: #0b0b0b; --text: #f1f1f1; background: var(--bg); color: var(--text); }
